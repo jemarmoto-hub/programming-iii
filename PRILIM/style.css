@@ -1,0 +1,609 @@
+
+/* =================================
+   NOVA STUDENT PORTAL
+   Designed by Jemar Moto
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5fb;
+    color: #18233d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: #101a35;
+    color: white;
+    min-height: 76px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #536dfe, #a855f7);
+    border-radius: 11px;
+    font-size: 20px;
+}
+
+.brand-light {
+    color: #8ca3ff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #aab5d0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffffff;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #d0d8ef;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #334b86;
+    color: white;
+    font-weight: bold;
+}
+
+/* MAIN LAYOUT */
+
+main {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+section {
+    margin-bottom: 28px;
+    scroll-margin-top: 20px;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(115deg, #101a35, #233d78, #5545a9);
+    min-height: 290px;
+    padding: 45px;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: white;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 520px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #758aff;
+    margin-bottom: 10px;
+}
+
+.hero .eyebrow {
+    color: #b5c4ff;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #a6b4ff;
+}
+
+.hero-description {
+    color: #d1daf5;
+    font-size: 14px;
+    margin-bottom: 25px;
+    max-width: 390px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #ffffff;
+    color: #253d82;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #aebeff;
+    transform: translateY(-3px);
+}
+
+/* HERO DECORATION */
+
+.hero-decoration {
+    width: 260px;
+    height: 230px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.hero-symbol {
+    width: 125px;
+    height: 125px;
+    display: grid;
+    place-items: center;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #8191ff, #a75df0);
+    font-size: 75px;
+    font-weight: 900;
+    color: white;
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.25);
+    transform: rotate(-8deg);
+    z-index: 2;
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 200px;
+    height: 200px;
+}
+
+.orbit-two {
+    width: 250px;
+    height: 250px;
+}
+
+.floating-tag {
+    position: absolute;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.13);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 22px;
+    color: #172442;
+}
+
+.small-note {
+    color: #78839c;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* STUDENT INFORMATION */
+
+.student-section,
+.content-section,
+.overview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(24, 35, 61, 0.04);
+}
+
+.status {
+    color: #168b68;
+    background: #e5f8f0;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.student-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.info-item {
+    padding: 14px;
+    background: #f7f8fc;
+    border-radius: 9px;
+    border-left: 3px solid #647cff;
+}
+
+.info-item span {
+    display: block;
+    color: #8993a9;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-item strong {
+    font-size: 13px;
+    color: #233052;
+}
+
+/* ACADEMIC CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 0.7px;
+    gap: 5px;
+}
+
+.stat-icon {
+    font-size: 20px;
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    margin: 15px 0 3px;
+}
+
+.stat-card p {
+    font-size: 11px;
+}
+
+.blue-card {
+    background: #e9efff;
+    color: #3454bf;
+}
+
+.purple-card {
+    background: #f0eaff;
+    color: #774ac3;
+}
+
+.orange-card {
+    background: #fff1e5;
+    color: #c57932;
+}
+
+.green-card {
+    background: #e5f7ef;
+    color: #24875e;
+}
+
+/* TABLES */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #172442;
+    color: white;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    font-size: 10px;
+    letter-spacing: 0.7px;
+}
+
+td {
+    padding: 14px 15px;
+    font-size: 12px;
+    border-bottom: 1px solid #edf0f6;
+    color: #536078;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #f3f5ff;
+}
+
+td:first-child {
+    color: #435ed0;
+    font-weight: bold;
+}
+
+/* ANNOUNCEMENTS */
+
+.announcement-list {
+    display: grid;
+    gap: 13px;
+}
+
+.announcement {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid #edf0f6;
+    border-radius: 11px;
+    transition: 0.3s;
+}
+
+.announcement:hover {
+    background: #f8f9ff;
+    border-color: #cbd4ff;
+}
+
+.announcement-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    background: #edf0ff;
+    color: #596ee3;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.announcement-label {
+    color: #697ce3;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.announcement h3 {
+    color: #263553;
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+.announcement p {
+    font-size: 11px;
+    color: #7b8599;
+}
+
+/* TASK REMINDERS */
+
+.task-list {
+    display: grid;
+    gap: 12px;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #f7f8fc;
+    border-radius: 10px;
+}
+
+.task strong {
+    font-size: 13px;
+    color: #263553;
+}
+
+.task p {
+    color: #8a94a8;
+    font-size: 11px;
+}
+
+.task-pending,
+.task-completed {
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.task-pending {
+    background: #fff0d8;
+    color: #b97821;
+}
+
+.task-completed {
+    background: #dcf7eb;
+    color: #16845a;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101a35;
+    color: #dce3fa;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-brand {
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #9cafff;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.copyright {
+    color: #8996b8;
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-decoration {
+        width: 190px;
+    }
+}
+
+@media (max-width: 650px) {
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .profile {
+        display: none;
+    }
+
+    .hero {
+        padding: 30px 22px;
+        min-height: 300px;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .student-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .student-section,
+    .content-section,
+    .overview-section {
+        padding: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    .stats-grid,
+    .student-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+    }
+}
